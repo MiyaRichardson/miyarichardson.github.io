@@ -2,700 +2,298 @@
 <html lang="en-GB">
 
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>CollectCare Case Study | Miya Richardson</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
-    rel="stylesheet"
-  >
-
+  <title>CollectCare case study | Miya Richardson</title>
+  <meta name="description" content="How Miya Richardson designed and tested CollectCare, a mobile concept for booking a prescription collection slot.">
   <link rel="stylesheet" href="portfolio.css">
-
 </head>
 
+<body class="on-green">
 
-<body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="site-shell">
-
-
-  <!-- HEADER -->
-
-  <header class="topbar">
-
-    <a class="brand" href="index.html">
-      Miya Richardson<span>.</span>
-    </a>
-
-    <nav class="nav">
-
-      <a href="index.html">
-        Home
-      </a>
-
-      <a href="index.html#projects">
-        Work
-      </a>
-
-      <a href="about.html">
-        About
-      </a>
-
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Miya Richardson</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
     </nav>
+  </div>
+</header>
 
+<main id="main">
+
+  <article>
+
+  <!-- INTRO -->
+
+  <header class="case-top">
+    <div class="wrap">
+      <div>
+        <h1>Knowing when your prescription is ready</h1>
+        <p>CollectCare is a mobile concept that lets people book a collection slot and see what’s happening with their medication.</p>
+        <dl class="facts">
+          <div><dt>My role</dt><dd>UX designer and researcher</dd></div>
+          <div><dt>Project</dt><dd>Solo, one week</dd></div>
+          <div><dt>Research</dt><dd>Two pharmacy staff, four competitor apps</dd></div>
+          <div><dt>Testing</dt><dd>Five people, task-based</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="screens" aria-hidden="true">
+      <div><img src="assets/images/collectcare-screen-4.webp" width="360" height="759" alt=""><img src="assets/images/collectcare-screen-6.webp" width="360" height="759" alt=""></div>
+      <div><img src="assets/images/collectcare-screen-3.webp" width="362" height="759" alt=""><img src="assets/images/collectcare-screen-2.webp" width="362" height="759" alt=""></div>
+      <div><img src="assets/images/collectcare-screen-1.webp" width="362" height="759" alt=""><img src="assets/images/collectcare-screen-3.webp" width="362" height="759" alt=""></div>
+    </div>
   </header>
 
 
-  <main>
+  <!-- SHORT VERSION -->
+
+  <section class="summary" aria-label="The short version">
+    <div class="wrap">
+      <div>
+        <h2>The problem</h2>
+        <p>People turn up at the pharmacy before their prescription is ready, because “sent” sounds like “ready”.</p>
+      </div>
+      <div>
+        <h2>What I did</h2>
+        <p>I spoke to two pharmacy staff, compared four apps, designed the concept and tested it with five people.</p>
+      </div>
+      <div>
+        <h2>What changed</h2>
+        <p>I made four fixes, mostly to words and timing. Missed tasks went from three to none.</p>
+      </div>
+    </div>
+  </section>
 
 
-    <!-- CASE STUDY -->
+  <div class="wrap case-body tint-green">
 
-    <article class="case-study">
+    <nav class="case-nav" aria-label="Sections in this case study">
+      <p>In this case study</p>
+      <a href="#problem">Problem</a>
+      <a href="#research">Research</a>
+      <a href="#design">Design</a>
+      <a href="#testing">Testing</a>
+      <a href="#final">Final design</a>
+      <a href="#reflection">Reflection</a>
+    </nav>
 
-
-      <!-- INTRO -->
-
-      <header class="case-study-header">
-
-        <p class="eyebrow mono">
-          Mobile UX &amp; Systems Design
-        </p>
-
-        <h1>
-          CollectCare — Improving the Prescription Pickup Experience
-        </h1>
+    <div class="case-main">
 
 
-        <div class="case-facts">
+    <!-- PROBLEM -->
 
-          <div>
-            <span class="case-fact-label mono">
-              Role
-            </span>
+    <section id="problem">
+      <h2>“Sent to the pharmacy” doesn’t mean “ready to collect”</h2>
+      <p>Once a prescription leaves the GP, patients can be left guessing. Many assume it’s ready as soon as it’s been sent. So they make the trip, then wait, or come back another day.</p>
 
-            <span>
-              UX Designer &amp; Researcher
-            </span>
-          </div>
+      <p class="question">How might we help people arrive at the pharmacy knowing their prescription will be ready?</p>
+    </section>
 
 
-          <div>
-            <span class="case-fact-label mono">
-              Platform
-            </span>
+    <!-- RESEARCH -->
 
-            <span>
-              Mobile Concept
-            </span>
-          </div>
+    <section id="research">
+      <h2>What I heard at the pharmacy counter</h2>
+      <p>I spoke to two people who work behind the desk where patients collect prescriptions. I asked how prescriptions are processed and why delays happen. Four things stood out, and each one shaped the design.</p>
 
+      <table class="note-table">
+        <thead>
+          <tr><th scope="col">What I heard</th><th scope="col">What I designed</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Patients often arrive before their prescription has been prepared.</td><td>A slot you can book, with the prescription ready by that time.</td></tr>
+          <tr><td>Staff say “it’s not ready yet” again and again.</td><td>The current status at the top of the home screen.</td></tr>
+          <tr><td>Patients don’t get live updates from the pharmacy.</td><td>A notification when the prescription is ready.</td></tr>
+          <tr><td>Many patients think “sent to pharmacy” means “ready to collect”.</td><td>Separate, plainly worded “being prepared” and “ready for collection” states.</td></tr>
+        </tbody>
+      </table>
 
-          <div>
-            <span class="case-fact-label mono">
-              Core Goal
-            </span>
-
-            <span>
-              Queue-Free Collection
-            </span>
-          </div>
-
-        </div>
-
-      </header>
+      <h3>What other apps do</h3>
+      <p>I reviewed four apps to see how they handle the wait between ordering and collecting.</p>
 
 
-      <!-- OVERVIEW -->
+      <div class="apps">
+        <div><h3>NHS App</h3><p>Has shown “ready to collect” updates since 2025, but only for pharmacies that take part. You find out when it’s ready, but you can’t plan a time.</p></div>
+        <div><h3>Pharmacy2U</h3><p>Strong on repeat prescriptions, but built around home delivery.</p></div>
+        <div><h3>Boots App</h3><p>Shows order status and offers click and collect. I found the status wording vague.</p></div>
+        <div><h3>Well Pharmacy App</h3><p>Clearer status steps, but I found no guaranteed collection time.</p></div>
+      </div>
 
-      <section class="case-section">
-
-        <div class="case-section-text">
-
-          <p class="eyebrow mono">
-            Overview
-          </p>
-
-          <p>
-            CollectCare is a mobile concept designed to make
-            prescription collection predictable and completely
-            queue-free. The goal was to give users clear updates,
-            remove uncertainty, and let them collect medication
-            without waiting.
-          </p>
-
-          <p>
-            People often arrive at pharmacies unsure whether
-            their prescription is ready. This leads to unnecessary
-            waiting, repeated trips, and confusion about next steps.
-          </p>
-
-        </div>
+      <p class="question">None of them combined a clear status with a collection slot you choose. That’s the gap CollectCare fills.</p>
+    </section>
 
 
-        <div class="case-hero-image case-phone">
-          <img
-            src="assets/images/collectcare-splash.png"
-            alt="CollectCare Splash Screen Concept"
-          >
-        </div>
+    <!-- DESIGN -->
 
-      </section>
+    <section id="design">
+      <h2>Mapping the journey before the screens</h2>
+      <p>I mapped the whole journey first. It showed me two moments where people need certainty: when they choose a time, and when the prescription becomes ready.</p>
 
+      <figure class="figure">
+        <img src="assets/images/collectcare-userflow-1.webp" width="2000" height="353" alt="First half of the user flow: open CollectCare, view My Prescription, check whether it needs renewing, select a pickup time and confirm it." loading="lazy">
+        <img src="assets/images/collectcare-userflow-2.webp" width="2000" height="360" alt="Second half of the user flow: the system prepares the prescription and notifies the user when it is ready, then the user checks in at the pharmacy and collects it." loading="lazy">
+      </figure>
 
-      <!-- PROBLEM -->
-
-      <section class="case-section single-column">
-
-        <div class="case-highlight">
-
-          <p class="eyebrow mono">
-            Problem Statement
-          </p>
-
-          <p>
-            Users need a clearer, more predictable way to collect
-            prescriptions without waiting.
-          </p>
-
-        </div>
-
-      </section>
-
-
-      <!-- RESEARCH -->
-
-      <section class="case-section single-column">
-
+      <div class="pair pair-tall">
         <div>
-
-          <p class="eyebrow mono">
-            Research &amp; Insights
-          </p>
-
-          <p>
-            I visited a local GP surgery and spoke with reception
-            staff about how prescriptions are processed and why
-            delays happen.
-          </p>
-
+          <h3>Sketches</h3>
+          <p>Six screens on paper, to settle what goes where and how home changes with the status.</p>
+          <img src="assets/images/collectcare-lowfi.webp" width="1600" height="2263" alt="Six hand-drawn phone screens with notes, covering home, booking, check-in, pending, ready and collected." loading="lazy">
         </div>
-
-
-        <div class="case-content-block">
-
-          <p class="eyebrow mono">
-            Key Insights from Staff
-          </p>
-
-          <ul class="insight-list">
-
-            <li>
-              <strong>01 /</strong>
-              Patients frequently arrive before prescriptions
-              are prepared.
-            </li>
-
-            <li>
-              <strong>02 /</strong>
-              Staff spend time repeating the same information
-              (It is not ready yet).
-            </li>
-
-            <li>
-              <strong>03 /</strong>
-              There is no real-time communication between
-              pharmacy and patient.
-            </li>
-
-            <li>
-              <strong>04 /</strong>
-              Many patients assume sent to pharmacy means
-              ready to collect.
-            </li>
-
-          </ul>
-
-        </div>
-
-      </section>
-
-
-      <!-- COMPETITOR ANALYSIS -->
-
-      <section class="case-section single-column">
-
         <div>
-
-          <p class="eyebrow mono">
-            Competitor Analysis
-          </p>
-
-          <p>
-            I analysed several existing applications to understand
-            what they do well and where they fall short:
-          </p>
-
+          <h3>Wireframes</h3>
+          <p>Layout, buttons and first labels. Testing showed me that some of those labels didn’t work.</p>
+          <img src="assets/images/collectcare-midfi.png" width="1370" height="2012" alt="Six greyscale wireframes of the same screens, with headings, status labels and buttons in place." loading="lazy">
         </div>
+      </div>
+    </section>
 
 
-        <div class="competitor-grid">
+    <!-- TESTING -->
 
+    <section id="testing">
+      <h2>Five people, four fixes</h2>
+      <p>Each person walked through the app and worked through a list of tasks. I kept a table of which ones they completed and where they got stuck.</p>
+      <p>I chose five because this was about finding problems, not measuring statistics. <a href="https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/">Nielsen Norman Group’s research</a> suggests five people will uncover about 85% of the usability problems in a design.</p>
 
-          <div class="case-minimal-card">
+      <dl class="score">
+        <div><dt>Missed tasks in the first round</dt><dd>3</dd></div>
+        <div><dt>Missed tasks after my changes</dt><dd>0</dd></div>
+      </dl>
 
-            <h4 class="mono">
-              NHS App
-            </h4>
+      <p>People were confused by unclear labels and steps that appeared at the wrong time. These are the four things I changed.</p>
 
-            <p>
-              Shows prescription history and lets users request
-              repeats. However, there is no real-time status and
-              no indication of when medication will actually be ready.
-            </p>
-
-          </div>
-
-
-          <div class="case-minimal-card">
-
-            <h4 class="mono">
-              Pharmacy2U
-            </h4>
-
-            <p>
-              Good repeat prescription management but entirely
-              delivery focused. It lacks an in-person pickup flow
-              or a time slot system.
-            </p>
-
-          </div>
-
-
-          <div class="case-minimal-card">
-
-            <h4 class="mono">
-              Boots App
-            </h4>
-
-            <p>
-              Shows order status and offers click-and-collect
-              options. Unfortunately, status updates are vague
-              and users still often queue.
-            </p>
-
-          </div>
-
-
-          <div class="case-minimal-card">
-
-            <h4 class="mono">
-              Well Pharmacy App
-            </h4>
-
-            <p>
-              Provides clearer status steps but gives no guaranteed
-              pickup time and lacks a ready-before-you-arrive promise.
-            </p>
-
-          </div>
-
-
-        </div>
-
-
-        <div class="case-content-block">
-
-          <p class="eyebrow mono">
-            Key Gaps Across Competitors
-          </p>
-
-          <ul class="insight-list">
-
-            <li>
-              No application guarantees a queue-free pickup.
-            </li>
-
-            <li>
-              Status wording is often unclear or delayed.
-            </li>
-
-            <li>
-              None show exactly when the prescription will be ready.
-            </li>
-
-            <li>
-              No application supports a time-slot model for
-              predictable collection.
-            </li>
-
-          </ul>
-
-        </div>
-
-      </section>
-
-
-      <!-- DESIGN APPROACH -->
-
-      <section class="case-section single-column">
-
+      <div class="change text-only">
         <div>
-
-          <p class="eyebrow mono">
-            Design Approach
-          </p>
-
-          <h2>
-            User Flow Map
-          </h2>
-
-          <p>
-            Before sketching, I mapped out the core journey to
-            ensure the path from notification to pickup felt seamless.
-          </p>
-
+          <h3>“Prescription due” was unclear</h3>
+          <dl>
+            <dt>What happened</dt><dd>People couldn’t tell whether it meant ready to collect or needing renewal.</dd>
+            <dt>What I changed</dt><dd>The label now says “Prescription to be renewed”, so it’s clear what needs to happen. You can see it in the next picture.</dd>
+          </dl>
         </div>
+      </div>
 
-
-        <div class="case-image-large">
-
-          <img
-            src="assets/images/collectcare-userflow.png"
-            alt="CollectCare User Flow Diagram"
-          >
-
-        </div>
-
-
-        <div class="process-grid">
-
-
-          <div>
-
-            <p class="eyebrow mono">
-              Low Fidelity
-            </p>
-
-            <p>
-              I started with low-fi wireframes to focus on structure,
-              flow, decision points, and user journey clarity without
-              getting distracted by UI polish.
-            </p>
-
-            <div class="case-image-medium">
-
-              <img
-                src="assets/images/collectcare-lowfi.png"
-                alt="Low Fidelity Wireframes"
-              >
-
-            </div>
-
-          </div>
-
-
-          <div>
-
-            <p class="eyebrow mono">
-              Mid Fidelity
-            </p>
-
-            <p>
-              Mid-fi helped refine hierarchy, spacing, button placement,
-              copy, and interaction logic to clarify initial user
-              misunderstandings.
-            </p>
-
-            <div class="case-image-medium">
-
-              <img
-                src="assets/images/collectcare-midfi.png"
-                alt="Mid Fidelity Wireframes"
-              >
-
-            </div>
-
-          </div>
-
-
-        </div>
-
-      </section>
-
-
-      <!-- TESTING -->
-
-      <section class="case-section single-column">
-
+      <div class="change">
         <div>
-
-          <p class="eyebrow mono">
-            Usability Testing &amp; Key Iterations
-          </p>
-
-          <p class="case-sub-label mono">
-            Testing iteration refinements
-          </p>
-
+          <h3>Check-in appeared too early</h3>
+          <dl>
+            <dt>What happened</dt><dd>People asked why they could check in before choosing a time.</dd>
+            <dt>What I changed</dt><dd>The check-in button stays hidden until a slot is booked or the prescription is ready.</dd>
+          </dl>
         </div>
+        <img src="assets/images/collectcare-iteration2.png" width="949" height="776" alt="Before and after home screens with handwritten notes. Prescription due becomes Prescription to be renewed, and the Check in at pharmacy button is removed." loading="lazy">
+      </div>
 
-
-        <div class="iteration-list">
-
-
-          <div class="iteration">
-
-            <div class="iteration-number">
-              01
-            </div>
-
-            <div>
-
-              <h3>
-                1. Wording adjustments for due status
-              </h3>
-
-              <p>
-                Users did not know if prescription due meant ready
-                for collection or needing renewal. I updated this
-                label to: <strong>Prescription to be renewed.</strong>
-              </p>
-
-            </div>
-
-          </div>
-
-
-          <div class="iteration">
-
-            <div class="iteration-number">
-              02
-            </div>
-
-            <div>
-
-              <h3>
-                2. Pharmacy check-in timing
-              </h3>
-
-              <p>
-                Users questioned why they could check in before
-                choosing a time. I removed the button until a slot
-                is booked or the prescription is ready.
-              </p>
-
-
-              <div class="case-image-small">
-
-                <img
-                  src="assets/images/collectcare-iteration2.png"
-                  alt="Check in button adjustment"
-                >
-
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <div class="iteration">
-
-            <div class="iteration-number">
-              03
-            </div>
-
-            <div>
-
-              <h3>
-                3. Waiting time labels
-              </h3>
-
-              <p>
-                Testers noted that displaying a waiting time felt
-                confusing when booking a specific slot. I removed
-                all waiting time labels and replaced the header with:
-                <strong>Your prescription will be ready to collect
-                before your selected time slot.</strong>
-              </p>
-
-            </div>
-
-          </div>
-
-
-          <div class="iteration">
-
-            <div class="iteration-number">
-              04
-            </div>
-
-            <div>
-
-              <h3>
-                4. Streamlining time slot cards
-              </h3>
-
-              <p>
-                Removing waiting times made the individual slot cards
-                much cleaner and easier to scan quickly.
-              </p>
-
-
-              <div class="case-image-small">
-
-                <img
-                  src="assets/images/collectcare-iteration4.png"
-                  alt="Streamlined slot cards"
-                >
-
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <div class="iteration">
-
-            <div class="iteration-number">
-              05
-            </div>
-
-            <div>
-
-              <h3>
-                5. Displaying selected times
-              </h3>
-
-              <p>
-                Several testers wanted to see their chosen slot again
-                to ensure they did not forget. I added a permanent
-                collection time banner at the top of the main page
-                after a slot is selected.
-              </p>
-
-
-              <div class="case-image-small">
-
-                <img
-                  src="assets/images/collectcare-iteration5.png"
-                  alt="Time banner indicator"
-                >
-
-              </div>
-
-            </div>
-
-          </div>
-
-
-        </div>
-
-      </section>
-
-
-      <!-- FINAL DESIGN -->
-
-      <section class="case-section single-column">
-
+      <div class="change">
         <div>
-
-          <p class="eyebrow mono">
-            Final Design
-          </p>
-
-          <p>
-            The final interface design is calm, clear, and highly predictable.
-          </p>
-
+          <h3>Waiting times made no sense next to a slot</h3>
+          <dl>
+            <dt>What happened</dt><dd>Each slot showed “Est. waiting time 5 mins”. That confused people who were booking a time to avoid waiting.</dd>
+            <dt>What I changed</dt><dd>I took waiting times out and added a plain promise: “Your prescription will be ready to collect by your selected time slot.”</dd>
+          </dl>
         </div>
+        <img src="assets/images/collectcare-iteration4.png" width="970" height="776" alt="Before and after booking screens with handwritten notes. Estimated waiting times are removed and the introduction is reworded." loading="lazy">
+      </div>
 
-
-        <div class="case-image-final">
-
-          <img
-            src="assets/images/collectcare-final.png"
-            alt="Final High Fidelity App Presentation"
-          >
-
-        </div>
-
-
-        <div class="final-points">
-
-          <div>
-            Clear prescription status
-          </div>
-
-          <div>
-            Predictable pickup slot booking
-          </div>
-
-          <div>
-            Guided check-in flow
-          </div>
-
-          <div>
-            Simple, user-friendly language
-          </div>
-
-        </div>
-
-      </section>
-
-
-      <!-- REFLECTION -->
-
-      <section class="case-section single-column final-section">
-
+      <div class="change">
         <div>
-
-          <p class="eyebrow mono">
-            Reflection
-          </p>
-
-          <p>
-            This project showed me how much clarity and wording matter.
-            Speaking to real staff, analysing existing applications,
-            and testing early helped me design an experience that
-            genuinely reduces uncertainty. Small changes, like removing
-            waiting times or rewriting a label, made the entire app feel
-            far more intuitive and trustworthy.
-          </p>
-
+          <h3>People wanted to see their slot again</h3>
+          <dl>
+            <dt>What happened</dt><dd>Several people wanted to check the time they’d picked, in case they forgot.</dd>
+            <dt>What I changed</dt><dd>The collection time now sits in the status card at the top of the home screen.</dd>
+          </dl>
         </div>
-
-      </section>
-
-
-    </article>
-
-  </main>
+        <img src="assets/images/collectcare-iteration5.png" width="971" height="776" alt="Before and after home screens with a handwritten note. The status card now says ready to collect by 10:00 to 10:30 AM." loading="lazy">
+      </div>
+    </section>
 
 
-  <footer class="footer">
+    <!-- FINAL DESIGN -->
 
-    <span>
-      Miya Richardson
-    </span>
+    <section id="final">
+      <h2>The home screen changes with your prescription</h2>
+      <p>Book a time, see it’s being prepared, then collect it. Each status is written in words as well as shown in colour.</p>
 
-    <span>
-      Case Study
-    </span>
+      <div class="try" data-mode="final" data-version="tested">
+        <div>
+          <h3>Try it yourself</h3>
+          <p>This is a working version. Book a slot, then collect your prescription.</p>
+          <button class="button" type="button" data-skip hidden>Skip ahead to pickup time</button>
+        </div>
+        <div class="phone" role="group" aria-label="CollectCare prototype">
+            <div class="p-screen">
+              <p class="p-title">My prescription</p>
+              <p class="p-label"><span>Prescription to be renewed</span></p>
+            </div>
+        </div>
+      </div>
 
-  </footer>
+    <figure class="figure">
+      <img src="assets/images/collectcare-final.png" width="1187" height="1579" alt="Six final CollectCare screens: home, book a pickup time, checked in, being prepared, ready for collection, and collected." loading="lazy">
+    </figure>
+    </section>
 
 
-</div>
+    <!-- REFLECTION -->
+
+    <section id="reflection">
+      <h2>What I learned, and what I’d do next</h2>
+      <p>The smallest changes helped most. Rewording a label did more than moving things around, so next time I’d test the words as early as the structure.</p>
+      <h3>What’s missing</h3>
+      <p>I only spoke to two members of staff, and I heard about patients’ frustrations second-hand. I had a week, so I put the time into testing the design.</p>
+      <h3>What I’d do next</h3>
+      <ul>
+        <li>Interview patients who collect regular prescriptions, and test the design with them.</li>
+        <li>Go back to pharmacy staff to ask whether timed slots are realistic, and what happens when stock is delayed.</li>
+        <li>Design for when things go wrong, such as a late prescription or a missed slot.</li>
+      </ul>
+    </section>
+
+    </div>
+  </div>
+
+  </article>
+
+  <nav class="next-project" aria-label="Next case study">
+    <div class="wrap">
+      <p>Next case study</p>
+      <a href="case-study-accessibility.html">MealMaster: recipes you can read, watch, hear or tick off</a>
+    </div>
+  </nav>
+
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+
+    <h2>Got a role or a project in mind?</h2>
+    <p>I’m looking for UX design, product design and user research roles. Email is the best way to reach me.</p>
+
+    <div class="contact-email">
+      <a href="mailto:miyarichardson91@gmail.com">miyarichardson91@gmail.com</a>
+      <button class="button" type="button" id="copy-email">Copy email</button>
+      <span class="sr-only" role="status" id="copy-status"></span>
+    </div>
+
+    <div class="contact-foot">
+      <span>Miya Richardson, UX designer, UK</span>
+      <div>
+        <a href="https://github.com/miyarichardson">GitHub</a>
+      </div>
+    </div>
+
+  </div>
+  <p class="big-name" aria-hidden="true">Miya Richardson</p>
+</footer>
+
+<script src="portfolio.js"></script>
+<script src="prototype.js"></script>
 
 </body>
 </html>

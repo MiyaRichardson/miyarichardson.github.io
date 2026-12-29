@@ -2,560 +2,284 @@
 <html lang="en-GB">
 
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Accessible Health Platform | Miya Richardson</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
-    rel="stylesheet"
-  >
-
+  <title>MealMaster case study | Miya Richardson</title>
+  <meta name="description" content="How Miya Richardson designed MealMaster, a recipe platform shaped by accessibility needs and WCAG 2.2.">
   <link rel="stylesheet" href="portfolio.css">
-
 </head>
 
+<body class="on-purple">
 
-<body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="site-shell">
-
-
-  <!-- HEADER -->
-
-  <header class="topbar">
-
-    <a class="brand" href="index.html">
-      Miya Richardson<span>.</span>
-    </a>
-
-    <nav class="nav">
-
-      <a href="index.html">
-        Home
-      </a>
-
-      <a href="index.html#projects">
-        Work
-      </a>
-
-      <a href="about.html">
-        About
-      </a>
-
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Miya Richardson</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
     </nav>
+  </div>
+</header>
 
+<main id="main">
+
+  <article>
+
+  <!-- INTRO -->
+
+  <header class="case-top">
+    <div class="wrap">
+      <div>
+        <h1>Recipes you can read, watch, hear or tick off</h1>
+        <p>MealMaster is a recipe and nutrition platform designed around physical, cognitive, visual and hearing impairments.</p>
+        <dl class="facts">
+          <div><dt>My role</dt><dd>UX and UI designer</dd></div>
+          <div><dt>Project</dt><dd>Solo Master’s project, three months</dd></div>
+          <div><dt>Platform</dt><dd>Responsive web, desktop and mobile</dd></div>
+          <div><dt>Testing</dt><dd>Five people, task-based</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="layers" aria-hidden="true"><img src="assets/images/mealmaster-screen-dashboard.webp" width="1400" height="851" alt=""><img src="assets/images/mealmaster-screen-recipes.webp" width="1400" height="1084" alt=""></div>
   </header>
 
 
-  <main>
+  <!-- SHORT VERSION -->
+
+  <section class="summary" aria-label="The short version">
+    <div class="wrap">
+      <div>
+        <h2>The problem</h2>
+        <p>Recipes expect you to read, remember, time and handle food all at once. That shuts some people out.</p>
+      </div>
+      <div>
+        <h2>What I did</h2>
+        <p>I built four personas, looked into voice control, and used WCAG 2.2 to guide the interface.</p>
+      </div>
+      <div>
+        <h2>What changed</h2>
+        <p>Testing showed people losing their place, so ingredients and steps became checklists.</p>
+      </div>
+    </div>
+  </section>
 
 
-    <article class="case-study">
+  <div class="wrap case-body tint-lilac">
+
+    <nav class="case-nav" aria-label="Sections in this case study">
+      <p>In this case study</p>
+      <a href="#problem">Problem</a>
+      <a href="#research">Research</a>
+      <a href="#decisions">Accessibility</a>
+      <a href="#testing">Testing</a>
+      <a href="#final">Final design</a>
+      <a href="#reflection">Reflection</a>
+    </nav>
+
+    <div class="case-main">
 
 
-      <!-- INTRO -->
+    <!-- PROBLEM -->
 
-      <header class="case-study-header">
+    <section id="problem">
+      <h2>Recipes assume a lot about the cook</h2>
+      <p>A typical recipe expects you to read small text, keep your place, hear a video and tap a screen with messy hands. If any one of those is difficult, cooking on your own gets harder.</p>
 
-        <p class="eyebrow mono">
-          UI · Accessibility
-        </p>
-
-        <h1>
-          Accessible Health Platform
-        </h1>
+      <p class="question">How might we help people follow a recipe independently, whatever way they read, hear, move or remember?</p>
+    </section>
 
 
-        <div class="case-facts">
+    <!-- RESEARCH -->
 
-          <div>
-
-            <span class="case-fact-label mono">
-              Role
-            </span>
-
-            <span>
-              UX / UI Designer
-            </span>
-
-          </div>
+    <section id="research">
+      <h2>Four personas and a closer look at voice control</h2>
+      <p>I created four personas covering physical, cognitive, visual and auditory impairments. Each one sets out how the impairment affects daily life, which assistive technology the person uses, and where that technology falls short. Here are two of them.</p>
 
 
-          <div>
-
-            <span class="case-fact-label mono">
-              Platform
-            </span>
-
-            <span>
-              Responsive Web Platform
-            </span>
-
-          </div>
-
-
-          <div>
-
-            <span class="case-fact-label mono">
-              Focus
-            </span>
-
-            <span>
-              Inclusive Interaction
-            </span>
-
-          </div>
-
-        </div>
-
-      </header>
-
-
-      <!-- OVERVIEW -->
-
-      <section class="case-section single-column">
-
+      <div class="pair">
         <div>
-
-          <p class="eyebrow mono">
-            Overview
-          </p>
-
-          <p>
-            This project involved designing an accessible health and nutrition web application for users with physical, cognitive, visual, and auditory impairments. The aim was to create a platform that supports independent cooking, reduces cognitive load, and ensures nutritional information is perceivable and operable for all users.
-          </p>
-
+          <h3>Daniel, 42, has arthritis</h3>
+          <a href="assets/images/placeholder-persona1.png"><img src="assets/images/placeholder-persona1.png" width="1689" height="1200" alt="Persona for Daniel Brown, a teacher with rheumatoid arthritis who uses a vertical mouse, iOS Voice Control and AssistiveTouch. Opens full size." loading="lazy"></a>
         </div>
-
-      </section>
-
-
-      <!-- PERSONAS -->
-
-      <section class="case-section single-column">
-
         <div>
-
-          <p class="eyebrow mono">
-            Personas
-          </p>
-
-          <p>
-            I created four personas representing each impairment category: physical, cognitive, visual, and auditory. These personas guided every design decision, ensuring the interface addressed real barriers faced by disabled users.
-          </p>
-
+          <h3>Elena, 29, has hearing loss</h3>
+          <a href="assets/images/placeholder-persona2.png"><img src="assets/images/placeholder-persona2.png" width="1689" height="1200" alt="Persona for Elena Vance, a junior graphic designer with sensorineural hearing loss who uses Bluetooth hearing aids, live captions and visual notifications. Opens full size." loading="lazy"></a>
         </div>
+      </div>
+
+      <h3>What I took from voice assistants</h3>
+      <p>Hands are often full or messy in a kitchen. I looked at how people use Siri, Google Assistant and built-in accessibility features, and set four rules:</p>
+      <ul>
+        <li>Support short commands such as “Next step”, “Repeat” and “How long?”</li>
+        <li>Accept different ways of saying the same thing.</li>
+        <li>Confirm each action, so people know they were heard.</li>
+        <li>Make it possible to move through a recipe hands-free.</li>
+      </ul>
+    </section>
 
 
-        <div class="persona-grid">
+    <!-- ACCESSIBILITY -->
 
+    <section id="decisions">
+      <h2>Five WCAG criteria that shaped the design</h2>
+      <p>I used WCAG 2.2 while designing, not as a checklist at the end. These five had the most visible effect.</p>
 
-          <div>
-
-            <span class="mono case-label">
-              Persona Model 1
-            </span>
-
-            <img
-              src="assets/images/placeholder-persona1.png"
-              alt="User Persona Sketch 1"
-            >
-
-          </div>
-
-
-          <div>
-
-            <span class="mono case-label">
-              Persona Model 2
-            </span>
-
-            <img
-              src="assets/images/placeholder-persona2.png"
-              alt="User Persona Sketch 2"
-            >
-
-          </div>
-
-
-        </div>
-
-      </section>
-
-
-      <!-- ACCESSIBILITY RESEARCH -->
-
-      <section class="case-section single-column">
-
+      <div class="change">
         <div>
-
-          <p class="eyebrow mono">
-            Accessibility Research
-          </p>
-
-          <p>
-            I conducted research into accessible devices and assistive technologies, focusing on how users interact with voice control systems such as Siri, Google Assistant, and built-in OS accessibility features. This included analysing natural language patterns, common trigger phrases, and how users phrase cooking-related commands.
-          </p>
-
+          <p class="criterion">1.4.6 Contrast (Enhanced), AAA</p>
+          <h3>Nutrition figures that are easy to read</h3>
+          <p>The main text and background pairs on the dashboard measure between 11:1 and 21:1. AAA asks for 7:1.</p>
         </div>
+        <img src="assets/images/placeholder-contrast.png" width="757" height="460" alt="Contrast checks beside the dashboard cards: purple on white 11.34, black on white 21, and black on lilac 14.95." loading="lazy">
+      </div>
 
-
-        <div class="case-content-block">
-
-          <p class="eyebrow mono">
-            Key Discoveries Summary
-          </p>
-
-          <ul class="insight-list">
-
-            <li>
-              <strong>01</strong>
-              Users prefer short, direct commands (Next step, Repeat, How long?).
-            </li>
-
-            <li>
-              <strong>02</strong>
-              Natural language varies widely, so commands must accept flexible phrasing.
-            </li>
-
-            <li>
-              <strong>03</strong>
-              Voice systems must confirm actions clearly to avoid confusion.
-            </li>
-
-            <li>
-              <strong>04</strong>
-              Hands-free navigation is essential for users with motor impairments or messy cooking environments.
-            </li>
-
-          </ul>
-
-        </div>
-
-      </section>
-
-
-      <!-- DESIGN GOALS -->
-
-      <section class="case-section single-column">
-
+      <div class="change">
         <div>
-
-          <p class="eyebrow mono">
-            Design Goals
-          </p>
-
+          <p class="criterion">1.2.6 Sign Language, AAA</p>
+          <h3>Videos with a BSL interpreter</h3>
+          <p>The British Sign Language interpreter takes up one-sixth of the picture, in line with Ofcom’s guidance for signed television. Captions appear at the same time on a solid dark background.</p>
         </div>
+        <img src="assets/images/signlanguage.png" width="1035" height="559" alt="Recipe video divided into six equal parts. The BSL interpreter fills the bottom right sixth, beside the caption Next, cut the lemon in half." loading="lazy">
+      </div>
 
-
-        <div class="goal-grid">
-
-
-          <div>
-
-            <p class="mono case-label">
-              01 Cognitive Simplicity
-            </p>
-
-            <p>
-              The interface was restructured into a linear, step-by-step flow to reduce cognitive load. Each task—searching, cooking, tracking nutrition—was broken into digestible, predictable steps.
-            </p>
-
-          </div>
-
-
-          <div>
-
-            <p class="mono case-label">
-              02&nbsp; Inclusive Interaction
-            </p>
-
-            <p>
-              Touch targets, spacing, and focus states were designed to support users with motor impairments, while ARIA labels ensured full compatibility with assistive technologies.
-            </p>
-
-          </div>
-
-
-        </div>
-
-      </section>
-
-
-      <!-- WCAG -->
-
-      <section class="case-section single-column">
-
-        <div class="case-section-heading">
-
-          <p class="eyebrow mono">
-            WCAG 2.2 Implementation
-          </p>
-
-          <p class="case-sub-label mono">
-            Structural criteria standards
-          </p>
-
-        </div>
-
-
-        <div class="wcag-list">
-
-
-          <!-- CONTRAST -->
-
-          <div class="wcag-item">
-
-            <div>
-
-              <span class="mono case-label">
-                Standard 1.4.6
-              </span>
-
-              <h3>
-                Contrast Enhanced (AAA)
-              </h3>
-
-              <p>
-                Critical nutritional data uses a 7:1 contrast ratio to support users with low vision and colour blindness.
-              </p>
-
-            </div>
-
-
-            <div class="wcag-image">
-
-              <img
-                src="assets/images/placeholder-contrast.png"
-                alt="Contrast Evaluation Grid"
-              >
-
-            </div>
-
-          </div>
-
-
-          <!-- SIGN LANGUAGE -->
-
-          <div class="wcag-item stacked">
-
-            <div>
-
-              <span class="mono case-label">
-                Standard 1.2.6
-              </span>
-
-              <h3>
-                Sign Language (AAA)
-              </h3>
-
-              <p>
-                To support users who rely on sign language, the app includes a dedicated BSL interpreter window for all instructional videos. Following accessibility best practice, the interpreter window occupies at least one-sixth of the video area, ensuring the signer remains clearly visible without obstructing essential content. Captions are displayed simultaneously, using a high-contrast background and sans-serif text to maximise readability.
-              </p>
-
-            </div>
-
-
-            <div class="wcag-image signlanguage-wrap">
-
-              <img
-                src="assets/images/signlanguage.png"
-                class="signlanguage-image"
-                alt="Sign Language Overlay Blueprint"
-              >
-
-            </div>
-
-          </div>
-
-
-          <!-- ERROR -->
-
-          <div class="wcag-item">
-
-            <div>
-
-              <span class="mono case-label">
-                Standard 3.3.1
-              </span>
-
-              <h3>
-                Error Identification (A)
-              </h3>
-
-              <p>
-                Errors are described in text, not colour alone, supporting users with cognitive impairments.
-              </p>
-
-            </div>
-
-
-            <div class="wcag-image">
-
-              <img
-                src="assets/images/placeholder-error.png"
-                alt="Error Text Validation States"
-              >
-
-            </div>
-
-          </div>
-
-
-          <!-- FOCUS -->
-
-          <div class="wcag-item">
-
-            <div>
-
-              <span class="mono case-label">
-                Standard 2.4.7
-              </span>
-
-              <h3>
-                Focus Visible (AA)
-              </h3>
-
-              <p>
-                A high-contrast focus ring ensures full keyboard navigation for users who cannot use a mouse.
-              </p>
-
-            </div>
-
-
-            <div class="wcag-image">
-
-              <img
-                src="assets/images/placeholder-focus.png"
-                alt="Keyboard Focus Ring Indicators"
-              >
-
-            </div>
-
-          </div>
-
-
-          <!-- VISUAL PRESENTATION -->
-
-          <div class="wcag-item stacked">
-
-            <div>
-
-              <span class="mono case-label">
-                Standard 1.4.8
-              </span>
-
-              <h3>
-                Visual Presentation (AAA)
-              </h3>
-
-              <p>
-                The interface follows WCAG 1.4.8 by limiting line length, increasing line spacing, and providing generous spacing between paragraphs. Recipe descriptions do not exceed 80 characters per line, and line height is set to 1.2–1.4em depending on the content type. This improves readability for users with cognitive impairments, dyslexia, and attention-related conditions.
-              </p>
-
-            </div>
-
-
-            <div class="wcag-image">
-
-              <img
-                src="assets/images/placeholder-readability.png"
-                alt="Type Layout Line Spacing Map"
-              >
-
-            </div>
-
-          </div>
-
-
-        </div>
-
-      </section>
-
-
-      <!-- POST TESTING -->
-
-      <section class="case-section single-column">
-
+      <div class="change">
         <div>
-
-          <p class="eyebrow mono">
-            Post-Testing Update
-          </p>
-
-          <p>
-            Usability testing revealed that users often lost track of which ingredients they had already used. To address this, a checklist system was added to the recipe steps, with large tap targets and screen reader friendly states (Checked / Not checked).
-          </p>
-
+          <p class="criterion">3.3.1 Error Identification, A</p>
+          <h3>Errors explained in words</h3>
+          <p>The message says what to fix, right next to the field. It never relies on a red border alone.</p>
         </div>
+        <img src="assets/images/placeholder-error.png" width="1152" height="700" alt="Health Data form. The age field contains abc and shows the message Please enter a valid age." loading="lazy">
+      </div>
 
-
-        <div class="case-image-medium">
-
-          <img
-            src="assets/images/placeholder-update.png"
-            alt="Ingredient Checklist Testing Blueprint"
-          >
-
-        </div>
-
-      </section>
-
-
-      <!-- FINAL SCREENS -->
-
-      <section class="case-section single-column final-section">
-
+      <div class="change">
         <div>
-
-          <p class="eyebrow mono">
-            Final Screens
-          </p>
-
-          <p>
-            A selection of final high-fidelity screens showcasing the completed interface. These demonstrate the visual system, accessibility patterns, and overall user experience brought together in the final build.
-          </p>
-
+          <p class="criterion">2.4.7 Focus Visible, AA</p>
+          <h3>A focus state you can’t miss</h3>
+          <p>A thick blue outline shows keyboard users where they are on the page.</p>
         </div>
+        <img src="assets/images/placeholder-focus.png" width="1152" height="700" alt="Activity Level screen with a thick blue border around the No exercise option." loading="lazy">
+      </div>
 
-
-        <div class="case-image-final">
-
-          <img
-            src="assets/images/placeholder-finalscreens.png"
-            alt="Final High-Fidelity UI Presentation"
-          >
-
+      <div class="change">
+        <div>
+          <p class="criterion">1.4.8 Visual Presentation, AAA</p>
+          <h3>Text with room to breathe</h3>
+          <p>Lines stay under 80 characters and cards leave space for text to grow. My line spacing is still tighter than the 1.5 this criterion sets out, so that’s on my list to fix.</p>
         </div>
-
-      </section>
-
-
-    </article>
-
-  </main>
+        <img src="assets/images/placeholder-readability.png" width="1015" height="762" alt="Recipe cards annotated with line length under 80 characters and current line spacing of 1.2 em and 1 em." loading="lazy">
+      </div>
+    </section>
 
 
-  <footer class="footer">
+    <!-- TESTING -->
 
-    <span>
-      Miya Richardson
-    </span>
-
-    <span>
-      Case Study
-    </span>
-
-  </footer>
+    <section id="testing">
+      <h2>People lost track of what they’d already used</h2>
+      <p>Each person walked through the app and worked through a list of tasks. I noted which ones they completed and where they got stuck.</p>
+      <p>Five is enough to find most problems early: <a href="https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/">Nielsen Norman Group’s research</a> suggests around 85% of them. The catch is that none of my five testers were disabled, so I can’t claim this design works for the people it’s meant for. That’s the first thing I’d put right.</p>
 
 
-</div>
+      <div class="change wide">
+        <div>
+          <h3>Ingredients and steps became checklists</h3>
+          <dl>
+            <dt>What happened</dt><dd>During a recipe, people often forgot which ingredients they’d already added.</dd>
+            <dt>What I changed</dt><dd>You can now tick off ingredients and steps, with large tap targets. Each item also has a “Checked” or “Not checked” state for screen readers.</dd>
+          </dl>
+        </div>
+        <img src="assets/images/placeholder-update.png" width="1160" height="670" alt="Before and after recipe pages. Bulleted ingredients and numbered steps become items that can be ticked off, with the current step outlined in blue." loading="lazy">
+      </div>
+    </section>
+
+
+    <!-- FINAL DESIGN -->
+
+    <section id="final">
+      <h2>From setting up to serving</h2>
+      <h3>Set up in small steps</h3>
+      <p>Four short stages, and you can skip any of them.</p>
+
+    <figure class="figure">
+      <img src="assets/images/mealmaster-onboarding.webp" width="1800" height="380" alt="Three onboarding screens: Activity Level, Fitness Goals and Profile Review." loading="lazy">
+    </figure>
+      <h3>Pick up where you left off</h3>
+      <p>Nutrition, recipe progress and today’s goals in one place.</p>
+
+    <figure class="figure">
+      <img src="assets/images/mealmaster-dashboard.webp" width="1672" height="811" alt="MealMaster dashboard on desktop and mobile, showing calories, protein, recipe progress and goals." loading="lazy">
+    </figure>
+      <h3>Search by what you can and want to eat</h3>
+      <p>Filters cover diet, nutrition goals and intolerances.</p>
+
+    <figure class="figure">
+      <img src="assets/images/mealmaster-recipes.webp" width="1692" height="929" alt="Recipe search on desktop and mobile, with filters for diet, nutrition goals and intolerances." loading="lazy">
+    </figure>
+      <h3>Cook your way</h3>
+      <p>Watch with captions and BSL, listen, or read and tick off each step.</p>
+
+    <figure class="figure">
+      <img src="assets/images/mealmaster-instructions.webp" width="1753" height="2110" alt="Lemon herb grilled chicken recipe on desktop and mobile, with a signed and captioned video, an ingredients checklist and step-by-step instructions." loading="lazy">
+    </figure>
+    </section>
+
+
+    <!-- REFLECTION -->
+
+    <section id="reflection">
+      <h2>What I learned, and what I’d do next</h2>
+      <p>WCAG gave me a solid baseline, but the biggest problem I found came from watching people. No guideline would have told me they’d forget whether the salt had gone in.</p>
+      <h3>What’s missing</h3>
+      <p>I didn’t test with disabled people. Personas can’t replace that, and meeting a WCAG criterion on a design doesn’t prove it works with real assistive technology.</p>
+      <h3>What I’d do next</h3>
+      <ul>
+        <li>Test with disabled cooks, on their own devices and with their own assistive technology.</li>
+        <li>Prototype the voice commands and try them in a real kitchen.</li>
+        <li>Increase line spacing to at least 1.5 and let people adjust it.</li>
+        <li>Give “focused” and “selected” different styles, because both currently use a blue outline.</li>
+      </ul>
+    </section>
+
+    </div>
+  </div>
+
+  </article>
+
+  <nav class="next-project" aria-label="Next case study">
+    <div class="wrap">
+      <p>Next case study</p>
+      <a href="case-study-collectcare.html">CollectCare: knowing when your prescription is ready</a>
+    </div>
+  </nav>
+
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+
+    <h2>Got a role or a project in mind?</h2>
+    <p>I’m looking for UX design, product design and user research roles. Email is the best way to reach me.</p>
+
+    <div class="contact-email">
+      <a href="mailto:miyarichardson91@gmail.com">miyarichardson91@gmail.com</a>
+      <button class="button" type="button" id="copy-email">Copy email</button>
+      <span class="sr-only" role="status" id="copy-status"></span>
+    </div>
+
+    <div class="contact-foot">
+      <span>Miya Richardson, UX designer, UK</span>
+      <div>
+        <a href="https://github.com/miyarichardson">GitHub</a>
+      </div>
+    </div>
+
+  </div>
+  <p class="big-name" aria-hidden="true">Miya Richardson</p>
+</footer>
+
+<script src="portfolio.js"></script>
 
 </body>
 </html>
